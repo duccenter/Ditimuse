@@ -1,0 +1,28 @@
+DITIMUSE — THÔNG TIN QUYỀN RIÊNG TƯ
+Do Diticoms phát triển · Cập nhật 02/12/2026
+
+Dự án, kịch bản, nhân vật mẫu và media được lưu trên máy tính trong thư mục dữ
+liệu hiện tại của app. Thay đổi đường dẫn tại Cài đặt. Gỡ cài đặt mặc định giữ
+dữ liệu để bạn có thể cài lại; xóa dự án/media từ giao diện khi không còn cần.
+
+Khi bạn tạo nội dung bằng AI, app gửi prompt và ảnh cần thiết tới Muse. Việc
+xử lý của Muse phụ thuộc tài khoản, mạng, khu vực và chính sách của họ.
+
+Phiên đăng nhập Muse, thông tin xác thực proxy và key kích hoạt đã nhập được
+mã hóa bằng Windows DPAPI, không đưa vào renderer hoặc log. DPAPI gắn với hồ
+sơ Windows; chuyển máy có thể cần đăng nhập và kích hoạt lại.
+
+Bot cấp key @ditisupport_bot dùng Telegram ID, sản phẩm đã chọn, mã bản cài/
+mã máy và ảnh minh chứng theo dõi fanpage. Quản trị viên duyệt ảnh trước khi
+cấp key. Kho riêng trên Google Sheets lưu quyền sở hữu key, trạng thái cấp và
+lịch sử quản trị. Dịch vụ kích hoạt nhận key, mã bản cài và nonce để ký xác
+nhận; không nhận dự án, ảnh/video hoặc phiên đăng nhập Muse từ bước này.
+
+Tham chiếu ảnh minh chứng trong ô yêu cầu được xóa sau duyệt/từ chối; tin/ảnh
+đã gửi Telegram vẫn chịu chính sách Telegram. Bot giữ dấu chủ sở hữu key để
+không cấp key thứ hai sau thu hồi. Liên hệ bot nếu cần xử lý dữ liệu cá nhân.
+
+App không tự gửi thư mục dự án tới Diticoms. Việc kiểm tra tài khoản, IP qua
+proxy và gọi dịch vụ AI chỉ diễn ra trong các chức năng có kết nối tương ứng.
+Tự xem xét dữ liệu trước khi xuất/gửi báo cáo chẩn đoán. Không gửi mật khẩu,
+cookie hoặc token vào bot hỗ trợ.

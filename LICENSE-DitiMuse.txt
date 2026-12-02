@@ -1,0 +1,59 @@
+ĐIỀU KHOẢN SỬ DỤNG VÀ PHÂN PHỐI DITIMUSE
+Phiên bản điều khoản: 02/12/2026
+
+1. Nhà phát triển và hình thức cung cấp
+DitiMuse do Diticoms phát triển và cung cấp dưới hình thức quà tặng miễn phí.
+Diticoms không bán phần mềm này, không thu phí tải phần mềm hoặc cấp key miễn phí
+qua @ditisupport_bot. Không tự nhận là đại lý, bán key hoặc thu tiền nhân danh
+Diticoms. Trang phát hành: https://github.com/duccenter/Ditimuse.
+
+2. Quyền sử dụng
+Bạn được cài đặt và sử dụng DitiMuse hợp pháp, kể cả để làm nội dung phục vụ công
+việc. Có thể giới thiệu đường dẫn phát hành chính thức cho người khác. Khi chia
+sẻ lại bản ứng dụng do Diticoms phát hành, giữ nguyên tên nhà phát triển, điều
+khoản và thông báo bản quyền; không thu phí bản ứng dụng hoặc key nhận miễn phí.
+Quy định này chỉ áp dụng phần thuộc quyền của Diticoms, không hạn chế các quyền
+được cấp riêng bởi giấy phép của thành phần mã nguồn mở.
+
+3. Key kích hoạt
+Key miễn phí được cấp sau khi quản trị viên duyệt minh chứng theo dõi fanpage
+https://www.facebook.com/diticomsvnam. Mỗi Telegram ID nhận một key cho DitiMuse;
+key gắn với một bản cài trên một máy, có thể bị thu hồi khi có hành vi chia sẻ,
+bán lại hoặc lạm dụng. Liên hệ bot hỗ trợ khi đổi máy. Key không có ngày hết hạn
+cố định nhưng xác nhận online có thời hạn, phụ thuộc dịch vụ cấp phép còn hoạt
+động. Không cam kết cung cấp dịch vụ hoặc cập nhật vô thời hạn.
+
+4. Dịch vụ AI của bên thứ ba
+DitiMuse không phải sản phẩm chính thức của Muse, Meta hoặc Telegram và không
+đại diện cho các đơn vị này. Các công đoạn AI cần tài khoản, Internet và quyền
+truy cập phù hợp. Phí, quota, giới hạn khu vực và điều khoản của bên cung cấp AI
+do họ quyết định; việc tặng DitiMuse không bao gồm tài khoản hoặc quota AI miễn
+phí. Tuân thủ điều khoản của dịch vụ mà bạn sử dụng.
+
+5. Dữ liệu và quyền riêng tư
+Dự án và media được lưu trên máy theo đường dẫn đã chọn. Phiên đăng nhập, proxy
+và key đã nhập được bảo vệ bằng Windows DPAPI. Khi dùng AI, prompt và media cần
+thiết được gửi tới dịch vụ AI để xử lý. Dịch vụ cấp key nhận Telegram ID, mã bản
+cài, key và thông tin kiểm tra cần thiết; ảnh minh chứng được gửi tới quản trị
+viên để duyệt. Không gửi mật khẩu, cookie hoặc phiên Muse vào bot. Tệp và ảnh
+đã gửi Telegram/Google chịu chính sách lưu trữ của các nền tảng đó. Xem thêm
+QUYEN-RIENG-TU.txt đi kèm phần mềm.
+
+6. Trách nhiệm với nội dung
+Bạn phải có quyền sử dụng ảnh, khuôn mặt, giọng nói, nhạc và tài liệu đầu vào.
+Không dùng để giả mạo, lừa đảo, xâm phạm quyền riêng tư hoặc tạo nội dung trái
+pháp luật. Bạn chịu trách nhiệm kiểm tra người nói, hình ảnh, bản quyền và tính
+chính xác trước khi công bố kết quả; nội dung AI có thể sai hoặc thay đổi.
+
+7. Giới hạn bảo đảm
+Ứng dụng được cung cấp theo hiện trạng. Trong phạm vi pháp luật cho phép,
+Diticoms không bảo đảm kết quả AI chính xác tuyệt đối, hoạt động không gián
+đoạn hoặc tương thích mọi máy. Chủ động sao lưu dự án. Không loại trừ những
+quyền hoặc trách nhiệm mà pháp luật không cho phép loại trừ.
+
+8. Thành phần bên thứ ba và hỗ trợ
+Giấy phép mã nguồn mở và quyền sở hữu của bên thứ ba vẫn được giữ nguyên.
+Xem THIRD_PARTY_NOTICES.md, thư mục licenses và các giấy phép đi kèm runtime.
+Hỗ trợ: https://t.me/ditisupport_bot.
+
+Việc sử dụng phần mềm thể hiện bạn đã đọc và đồng ý với các điều khoản này.

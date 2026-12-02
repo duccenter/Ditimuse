@@ -1,0 +1,10 @@
+private/
+*.pem
+*.key
+*.csv
+*.xlsx
+.env*
+!*.example.json
+script-properties.local.json
+.clasp.json
+.clasprc.json
